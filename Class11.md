@@ -1,13 +1,36 @@
 # Cloud Storage → 
+Cloud Storage is a service for storing your [objects](https://cloud.google.com/storage/docs/objects) in Google Cloud. An object is an immutable piece of data consisting of a file of any format. You store objects in containers called [buckets](https://cloud.google.com/storage/docs/buckets). All buckets are associated with a [project](https://cloud.google.com/storage/docs/projects), and you can group your projects under an [organization](https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy#organizations). Each project, bucket, and object in Google Cloud is a resource in Google Cloud, as are things such as [Compute Engine instances](https://cloud.google.com/compute/docs/instances).
 
+After you create a project, you can [create Cloud Storage buckets](https://cloud.google.com/storage/docs/creating-buckets), [upload objects](https://cloud.google.com/storage/docs/uploading-objects) to your buckets, and [download objects](https://cloud.google.com/storage/docs/downloading-objects) from your buckets. You can also grant permissions to make your data accessible to principals you specify, or - for certain use cases such as hosting a website - [accessible to everyone on the public internet](https://cloud.google.com/storage/docs/access-control/making-data-public).
 Service which is used for storing the objects. An object is a data and can be in any file format. (txt, json, csv, audio, video)
+
+![image](https://user-images.githubusercontent.com/53463349/195113865-1fdda64c-0954-406b-a007-6882cbadb75f.png)
 
 Structured data→ txt, csv, json
 Unstructured data → image, audio, video. 
 
 Objects are stored in a container , this container is called a bucket. 
 
+Here's how the Cloud Storage structure can apply to a real-world case:
 
+Organization: Your company, called Example Inc., creates a Google Cloud organization called exampleinc.org.
+
+Project: Example Inc. is building several applications, and each one is associated with a project. Each project has its own set of Cloud Storage APIs, as well as other resources.
+
+Bucket: Each project can contain multiple buckets, which are containers to store your objects. For example, you might create a photos bucket for all the image files your app generates and a separate videos bucket.
+
+Object: An individual file, such as an image called puppy.png.
+
+#Basic tools for Cloud Storage
+Here are some basic ways you can interact with Cloud Storage:
+
+Console: The [Google Cloud console](https://console.cloud.google.com/storage/browser) provides a visual interface for you to manage your data in a browser.
+
+Google Cloud CLI: The [gcloud CLI](https://cloud.google.com/sdk/gcloud) allows you to interact with Cloud Storage through a terminal using [gcloud storage commands](https://cloud.google.com/sdk/gcloud/reference/storage).
+
+Client libraries: The Cloud Storage [client libraries](https://cloud.google.com/storage/docs/reference/libraries) allow you to manage your data using one of your preferred languages, including C++, C#, Go, Java, Node.js, PHP, Python, and Ruby.
+
+REST APIs: Manage your data using the [JSON](https://cloud.google.com/storage/docs/json_api) or [XML](https://cloud.google.com/storage/docs/xml-api/overview) API.
 
 # Google Cloud Storage Hierarchy 
 
