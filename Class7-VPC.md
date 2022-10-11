@@ -1,4 +1,4 @@
-Basics of Networking 
+# Basics of Networking 
 
 IP - internet protocol 
 IPs are 2 types IPV4 and IPV6
@@ -20,7 +20,7 @@ IP ranges start from 0 to 255.
 01101111.01101100.00001100.00001011
 
 
-IPV4 has various Classes 
+# IPV4 has various Classes 
 https://www.guru99.com/ip-address-Classes.html
 
 
@@ -45,7 +45,7 @@ Class D	224-255
 
 
 
-IP Header Classes:
+# IP Header Classes:
 Class
 Address Range
 Subnet masking
@@ -91,7 +91,7 @@ This Class is reserved for research and Development Purposes.
 
 
 
-VPC – Virtual private cloud 
+# VPC – Virtual private cloud 
 
 Which of the following will have highest numbers IPs 
 10.2.4.0/8
@@ -113,7 +113,7 @@ First and last IPs are reserved for networking masking
 From 16iPs , you can only 12 IPs.
 
 
-Subnetting 
+# Subnetting 
 
 It is the process of dividing the network into subnetworks. 
 
@@ -128,7 +128,7 @@ Create VPC
 
 
 
-Firewall Rules 
+# Firewall Rules 
 
 
 Allow-http
@@ -149,7 +149,7 @@ A single firewall having 2 rules , one is allowed and one denied and having the 
 Reason → deny will supersede the allow firewall rule.
 
 
-MTU 
+# MTU 
 What is an MTU: MTU or Maximum Transmission unit, is the largest size packet that can be delivered in bytes without fragmentation. The largest size allowed over Ethernet and most of internet service providers is 1500 bytes. This means the maximum size a data packet can transmit is 1500 bytes.1
 
 https://www.tp-link.com/us/support/faq/1134/
