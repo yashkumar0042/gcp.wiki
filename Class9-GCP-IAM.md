@@ -1,6 +1,7 @@
 # IAM - Identity and Access Management 
 
-# Identity -> it is used to manage the users and their roles?. It is the user’/accounts s unique ID. 
+# Identity ->
+ it is used to manage the users and their roles?. It is the user’/accounts s unique ID. 
 
 Email account - xyz@gmail.com
 Group account → combo of various gmail IDs. 
