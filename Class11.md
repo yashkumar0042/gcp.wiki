@@ -21,7 +21,7 @@ Bucket: Each project can contain multiple buckets, which are containers to store
 
 Object: An individual file, such as an image called puppy.png.
 
-#Basic tools for Cloud Storage
+# Basic tools for Cloud Storage
 Here are some basic ways you can interact with Cloud Storage:
 
 Console: The [Google Cloud console](https://console.cloud.google.com/storage/browser) provides a visual interface for you to manage your data in a browser.
